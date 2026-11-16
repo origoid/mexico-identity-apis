@@ -16,7 +16,7 @@ Last reviewed: **November 15, 2026**.
 Four columns mean the same in every table:
 
 - **Price published**: the public pages give figures that let you work out what one query costs.
-- **Free trial**: the provider states free credits, free queries or a free account that can call the API. A sandbox with fixed sample responses does not count.
+- **Free to try**: the provider states free credits, free queries or a free account that can call the API. A sandbox with fixed sample responses does not count.
 - **Server SDK**: an official package to call the API from a backend, in a public registry or repository. SDKs that capture documents or faces on web or mobile do not count. It refers to the provider's API in general.
 - **MCP server**: a public MCP server that runs the provider's API. A server that only searches the documentation does not count. It refers to the provider's API in general.
 
@@ -36,7 +36,7 @@ Providers that document a dedicated API query to validate a CURP, the 18-charact
 - **CURP validation**: a query that receives a CURP and returns whether it is valid, with the person's record.
 - **Lookup by personal data**: a query that finds the CURP in the registry from name, date of birth, sex and state of birth. A CURP calculated by an algorithm does not count.
 
-| Provider | CURP validation | Lookup by personal data | Price published | Free trial | Server SDK | MCP server |
+| Provider | CURP validation | Lookup by personal data | Price published | Free to try | Server SDK | MCP server |
 |---|---|---|---|---|---|---|
 | OrigoID | [Yes](https://origoid.com/en/curp-validation.html) | [Yes](https://docs.origoid.com/en/api-reference/renapo/retrieve-curp-via-demographics) | [Yes](https://origoid.com/en/#precios) | [Yes](https://origoid.com/en/#precios) | [Yes](https://github.com/origoid) | [Yes](https://github.com/origoid/mcp-server) |
 | AlphaTech | [Yes](https://alphatechsis.com/productos/curp-finder.html) | [Yes](https://alphatechsis.com/productos/curp-finder.html) | No | [Yes](https://alphatechsis.com/) | No | No |
@@ -55,7 +55,7 @@ Providers that document a dedicated API query to validate a CURP, the 18-charact
 | Verificamex | [Yes](https://identity.docs.verificamex.com/renapo/curp-validation/) | No | [Yes](https://verificamex.com/precios/verificacion-identidad) | [Yes](https://verificamex.com/soluciones/api-curp) | No | No |
 | Verifik | [Yes](https://docs.verifik.co/identity/mexico/) | No | No | [Yes](https://verifik.co/en/mexico-ine-verification-api/) | No | No |
 
-16 providers. 10 document a lookup by personal data, 6 publish a price, 9 state a free trial, 4 have a public server SDK and 5 a public MCP server.
+16 providers. 10 document a lookup by personal data, 6 publish a price, 9 are free to try, 4 have a public server SDK and 5 a public MCP server.
 
 - API Market ([source](https://apimarket.mx/marketplace/obtener-curp-por-datos)) and Valida CURP ([source](https://api.valida-curp.com.mx/documentacion)) document a CURP calculated by an algorithm from personal data, not looked up in the registry. That is why they have "No" under lookup.
 - AlphaTech [states](https://alphatechsis.com/desarrolladores/index.html) it has SDKs and an MCP server, distributed only inside its customer portal.
@@ -70,7 +70,7 @@ Providers that document a dedicated API query to check a voter ID card against t
 - **OCR of the card**: reads the data from a photo of the voter ID.
 - **Face match**: compares a selfie with the photo on the ID.
 
-| Provider | INE validation | OCR of the card | Face match | Price published | Free trial | Server SDK | MCP server |
+| Provider | INE validation | OCR of the card | Face match | Price published | Free to try | Server SDK | MCP server |
 |---|---|---|---|---|---|---|---|
 | OrigoID | [Yes](https://origoid.com/en/ine-validation.html) | [Yes](https://origoid.com/en/ine-ocr.html) | [Yes](https://origoid.com/en/face-match.html) | [Yes](https://origoid.com/en/#precios) | [Yes](https://origoid.com/en/#precios) | [Yes](https://github.com/origoid) | [Yes](https://github.com/origoid/mcp-server) |
 | AlphaTech | [Yes](https://alphatechsis.com/productos/ine-finder.html) | [Yes](https://alphatechsis.com/productos/ine-finder.html) | [Yes](https://alphatechsis.com/productos/biometrics-doc.html) | No | [Yes](https://alphatechsis.com/) | No | No |
@@ -86,7 +86,7 @@ Providers that document a dedicated API query to check a voter ID card against t
 | Verificamex | [Yes](https://identity.docs.verificamex.com/ine-validation/nominal-list-validation/) | [Yes](https://identity.docs.verificamex.com/ine-validation/frontal-ocr-ine/) | [Yes](https://identity.docs.verificamex.com/ine-validation/compare-face/) | [Yes](https://verificamex.com/precios/verificacion-identidad) | [Yes](https://verificamex.com/soluciones/api-curp) | No | No |
 | Verifik | [Yes](https://docs.verifik.co/identity/mexico-ine/) | [Yes](https://docs.verifik.co/identity/mexico-ine-ocr/) | [Yes](https://docs.verifik.co/biometrics/compare/) | No | [Yes](https://verifik.co/en/mexico-ine-verification-api/) | No | No |
 
-13 providers. 12 document OCR of the card, 12 a face match, 3 publish a price, 6 state a free trial, 3 have a public server SDK and 4 a public MCP server.
+13 providers. 12 document OCR of the card, 12 a face match, 3 publish a price, 6 are free to try, 3 have a public server SDK and 4 a public MCP server.
 
 - Círculo de Crédito and Didit describe INE validation without using the term "Lista Nominal".
 - The notes on AlphaTech, JAAK and Verifik in the CURP section apply here too.
