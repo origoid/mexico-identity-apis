@@ -1,8 +1,8 @@
 # Mexico identity verification APIs
 
-A sourced list of APIs that verify Mexican identity data: **CURP** (RENAPO), **INE voter ID** (Lista Nominal) and **IMSS** (NSS, employment, contribution weeks, plus ISSSTE).
+A sourced list of APIs that verify Mexican identity data: **CURP** (RENAPO), **INE voter ID** (Lista Nominal) and **IMSS** (NSS, employment, contribution weeks).
 
-*Lista con fuentes de APIs que verifican datos de identidad en México: CURP (RENAPO), credencial del INE (Lista Nominal) e IMSS (NSS, empleo, semanas cotizadas, más ISSSTE). La tabla del IMSS está en español en [origoid.com/comparativa-apis-imss.html](https://origoid.com/comparativa-apis-imss.html).*
+*Lista con fuentes de APIs que verifican datos de identidad en México: CURP (RENAPO), credencial del INE (Lista Nominal) e IMSS (NSS, empleo, semanas cotizadas). La tabla del IMSS está en español en [origoid.com/comparativa-apis-imss.html](https://origoid.com/comparativa-apis-imss.html).*
 
 Last reviewed: **November 15, 2026**.
 
@@ -95,24 +95,24 @@ Providers that document a dedicated API query to check a voter ID card against t
 
 Providers that document at least one dedicated IMSS query by API. The same table in Spanish, with what each one requires and how it delivers the result, is at [origoid.com/comparativa-apis-imss.html](https://origoid.com/comparativa-apis-imss.html) ([English](https://origoid.com/en/imss-api-comparison.html)).
 
-- **NSS**, **Current employment**, **Contribution weeks**, **ISSSTE**: a query dedicated to that data. Data that only comes inside another query counts as "No". Entitlement validity ("vigencia de derechos") is a different service and does not count as current employment.
+- **NSS**, **Current employment**, **Contribution weeks**: a query dedicated to that data. Data that only comes inside another query counts as "No". Entitlement validity ("vigencia de derechos") is a different service and does not count as current employment.
 - **Status page**: counts when it is public and lists the IMSS services.
 
-| Provider | NSS | Current employment | Contribution weeks | ISSSTE | Price published | Status page |
-|---|---|---|---|---|---|---|
-| OrigoID | [Yes](https://docs.origoid.com/es/api-reference/social-security/get-nss-async) | [Yes](https://docs.origoid.com/es/api-reference/social-security/employment-status-async) | [Yes](https://docs.origoid.com/es/api-reference/social-security/contribution-weeks) | [Yes](https://docs.origoid.com/es/api-reference/social-security/issste-record) | [Yes](https://origoid.com/en/#precios) | [Yes](https://status.origoid.com) |
-| AlphaTech | [Yes](https://alphatechsis.com/productos/nss-finder.html) | No | [Yes](https://alphatechsis.com/productos/imss-finder.html) | [Yes](https://alphatechsis.com/productos/issste-finder.html) | No | No |
-| API Market | [Yes](https://apimarket.mx/marketplace/localiza-nss-con-curp) | No | No | No | [Yes](https://apimarket.mx/pricing) | No |
-| Belvo | No | [Yes](https://developers.belvo.com/products/employments_mexico/employments-mexico-introduction) | [Yes](https://developers.belvo.com/products/employments_mexico/employments-mexico-introduction) | [Yes](https://developers.belvo.com/products/employments_mexico/employments-mexico-introduction) | No | [Yes](https://institutions.belvo.com) |
-| Círculo de Crédito | No | [Yes](https://developer.circulodecredito.com.mx/producto/eva) | No | [Yes](https://developer.circulodecredito.com.mx/producto/eva) | No | No |
-| Consulta Única | [Yes](https://docs.consultaunica.mx/services/imss/nss_fast.html) | No | [Yes](https://docs.consultaunica.mx/services/imss/sc_premium.html) | No | [Yes](https://consultaunica.mx/paquetes) | [Yes](https://status.consultaunica.mx/) |
-| Incode | No | No | [Yes](https://developer.incode.com/api-reference/get-imss/) | No | No | No |
-| Kiban | [Yes](https://docs.kiban.com/reference/nss) | No | No | [Yes](https://docs.kiban.com/docs/historial-laboral-del-issste) | No | [Yes](https://status.kiban.com/) |
-| Nubarium | [Yes](https://documenter.nubarium.com/) | [Yes](https://documenter.nubarium.com/) | [Yes](https://nubarium.com/productos) | [Yes](https://documenter.nubarium.com/) | No | No |
-| Palenca | No | [Yes](https://www.palenca.com/mx/cobertura/trabajadores-formales/) | No | No | No | No |
-| Tu Identidad | [Yes](https://docs.tuidentidad.com/docs.html) | No | [Yes](https://tuidentidad.com/es_es/validacion-de-historial-laboral/) | No | No | No |
+| Provider | NSS | Current employment | Contribution weeks | Price published | Status page |
+|---|---|---|---|---|---|
+| OrigoID | [Yes](https://docs.origoid.com/es/api-reference/social-security/get-nss-async) | [Yes](https://docs.origoid.com/es/api-reference/social-security/employment-status-async) | [Yes](https://docs.origoid.com/es/api-reference/social-security/contribution-weeks) | [Yes](https://origoid.com/en/#precios) | [Yes](https://status.origoid.com) |
+| AlphaTech | [Yes](https://alphatechsis.com/productos/nss-finder.html) | No | [Yes](https://alphatechsis.com/productos/imss-finder.html) | No | No |
+| API Market | [Yes](https://apimarket.mx/marketplace/localiza-nss-con-curp) | No | No | [Yes](https://apimarket.mx/pricing) | No |
+| Belvo | No | [Yes](https://developers.belvo.com/products/employments_mexico/employments-mexico-introduction) | [Yes](https://developers.belvo.com/products/employments_mexico/employments-mexico-introduction) | No | [Yes](https://institutions.belvo.com) |
+| Círculo de Crédito | No | [Yes](https://developer.circulodecredito.com.mx/producto/eva) | No | No | No |
+| Consulta Única | [Yes](https://docs.consultaunica.mx/services/imss/nss_fast.html) | No | [Yes](https://docs.consultaunica.mx/services/imss/sc_premium.html) | [Yes](https://consultaunica.mx/paquetes) | [Yes](https://status.consultaunica.mx/) |
+| Incode | No | No | [Yes](https://developer.incode.com/api-reference/get-imss/) | No | No |
+| Kiban | [Yes](https://docs.kiban.com/reference/nss) | No | No | No | [Yes](https://status.kiban.com/) |
+| Nubarium | [Yes](https://documenter.nubarium.com/) | [Yes](https://documenter.nubarium.com/) | [Yes](https://nubarium.com/productos) | No | No |
+| Palenca | No | [Yes](https://www.palenca.com/mx/cobertura/trabajadores-formales/) | No | No | No |
+| Tu Identidad | [Yes](https://docs.tuidentidad.com/docs.html) | No | [Yes](https://tuidentidad.com/es_es/validacion-de-historial-laboral/) | No | No |
 
-11 providers. 2 document the three IMSS queries (NSS, current employment and contribution weeks), 6 document ISSSTE, 3 publish a price and 4 have a public status page that lists IMSS.
+11 providers. 2 document the three IMSS queries (NSS, current employment and contribution weeks), 3 publish a price and 4 have a public status page that lists IMSS.
 
 - API Market's contribution-weeks page [states](https://apimarket.mx/marketplace/consultar-historial-laboral) the service is under maintenance.
 - Left out: Nufi and Verifica ID mention IMSS without documenting the query. Trully's site could not be opened. API Pull prices each query in a cryptocurrency.
@@ -133,7 +133,6 @@ The public pages where a person can check their own data. None of them is an API
 - **Lista Nominal**: the INE roll of citizens with a valid voter ID.
 - **CIC**: Código de Identificación de la Credencial. Nine digits on the back of the voter ID.
 - **IMSS**: Instituto Mexicano del Seguro Social. Social security for private-sector workers.
-- **ISSSTE**: Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado. Social security for government workers.
 - **NSS**: Número de Seguridad Social. The 11-digit social security number assigned by IMSS.
 - **Semanas cotizadas**: contribution weeks. The weeks a worker has been registered with IMSS by an employer.
 - **RFC**: Registro Federal de Contribuyentes. The tax ID issued by SAT.
